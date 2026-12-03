@@ -43,7 +43,7 @@ h1,h2,h3,p{margin:0}ul,ol{margin:0;padding:0}
 .cta .pill{margin-top:34px}
 .hero{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:var(--deep);min-height:420px}
 .hero.tall{min-height:min(92vh,860px)}.hero.vision{padding:clamp(100px,14vw,170px) 22px}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,20,35,.55),rgba(0,20,35,.25) 45%,rgba(0,20,35,.65))}
 .vision .shade{background:rgba(0,25,40,.58)}
 .hero-in{position:relative;padding:100px 22px;max-width:980px}.vision .hero-in{padding:0}
