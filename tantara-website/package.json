@@ -1,0 +1,14 @@
+{
+  "name": "tantara-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tantara Development Insights website: static, bilingual (EN/PT), no runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:preview": "node src/build.mjs --preview",
+    "serve": "node src/serve.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
